@@ -5,19 +5,21 @@ Card payments for owner-run shops: one price per revenue tier, a free statement 
 ## Architecture
 
 ```mermaid
-flowchart TD
-    U[Users: merchant, sales and support, advertiser]
-    A[Apps: upload page, CRM, POS and display, ad dashboard]
-    S[Core services: fee analysis, lead scoring, ad server, billing]
-    E[External: payment partner, OCR and LLM, data and ad sources]
-    U --> A --> S --> E
+flowchart LR
+    U[Users] --> A[Apps] --> S[Core services] --> E[External]
 ```
+
+| Users | Apps | Core services | External |
+|---|---|---|---|
+| Merchant | Upload page, POS display | Fee analysis, billing | Payment partner |
+| Sales and support | CRM | Lead scoring | OCR and LLM, directories |
+| Advertiser | Ad dashboard | Ad server | Ad platforms |
 
 The licensed payment partner runs the terminal and handles all funds. PaymentFit only reads transaction and payout data.
 
-<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/f2980619-6ea4-4d52-b3cd-9954b5c60f03" />
-
 ## Components
+
+<img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/f2980619-6ea4-4d52-b3cd-9954b5c60f03" />
 
 | Component | Job |
 |---|---|
@@ -48,4 +50,5 @@ The licensed payment partner runs the terminal and handles all funds. PaymentFit
 - Buy or build the POS
 - Data storage, deletion period and consent (lawyer)
 - Business card surcharge and minimum revenue
+
 
