@@ -31,6 +31,27 @@ The licensed payment partner runs the terminal and handles all funds. PaymentFit
 | Ad server | Delivers spots, counts one impression per payment |
 | Billing | Matches payouts, issues merchant ad credits |
 
+
+paymentfit/
+├── apps/
+│   ├── upload/          # statement upload page
+│   ├── crm/             # leads and review queue
+│   ├── ads/             # ad dashboard (later)
+│   └── display/         # POS customer display (later)
+├── services/
+│   └── api/             # one backend
+│       ├── fees/        # extraction, pricing, offer PDF
+│       ├── leads/       # filtering and priority
+│       ├── adserver/    # delivery and counting (later)
+│       └── billing/     # payout match, credits
+├── integrations/        # payment partner, OCR/LLM
+├── tests/
+├── docs/
+├── .env.example
+├── docker-compose.yml
+└── README.md
+
+
 ## Roadmap
 
 1. **MVP:** upload page, fee analysis (by hand first), simple CRM.
