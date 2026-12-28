@@ -15,7 +15,7 @@ flowchart TD
 
 The licensed payment partner runs the terminal and handles all funds. PaymentFit only reads transaction and payout data.
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/f2980619-6ea4-4d52-b3cd-9954b5c60f03" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/f2980619-6ea4-4d52-b3cd-9954b5c60f03" />
 
 ## Components
 
