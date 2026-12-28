@@ -32,6 +32,7 @@ The licensed payment partner runs the terminal and handles all funds. PaymentFit
 | Billing | Matches payouts, issues merchant ad credits |
 
 
+```
 paymentfit/
 ├── apps/
 │   ├── upload/          # statement upload page
@@ -50,7 +51,7 @@ paymentfit/
 ├── .env.example
 ├── docker-compose.yml
 └── README.md
-
+```
 
 ## Roadmap
 
