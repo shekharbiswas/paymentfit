@@ -19,7 +19,7 @@ The licensed payment partner runs the terminal and handles all funds. PaymentFit
 
 ## Components
 
-<img width="600" height="350" alt="image" src="https://github.com/user-attachments/assets/f2980619-6ea4-4d52-b3cd-9954b5c60f03" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/f2980619-6ea4-4d52-b3cd-9954b5c60f03" />
 
 | Component | Job |
 |---|---|
